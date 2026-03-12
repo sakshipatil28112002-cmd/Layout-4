@@ -1,0 +1,71 @@
+/* universal selector */
+*{
+    margin:0;
+    padding:0;
+    font-family: "Open Sans", sans-serif;
+}
+
+
+/* container */
+.container{
+	margin:40px auto;
+    width:532px;
+    text-align:center;
+}
+
+/* logo */
+.logo-wrapper{
+	margin-bottom:40px;     /* top  bottom=40 , left right = 0 */
+    margin:40px 0;
+}
+
+/* card common style */
+.card{
+    margin:25px 0;
+    padding:25px;
+    border-radius:10px;
+    text-align:left;
+}
+
+/* individual colors */
+.blue{
+    background:#9fb3d9;
+}
+
+.orange{
+    background:#e4b483;
+	color:#af6722;
+}
+.orange p{
+	color:#2b2b2b;
+}
+
+.green{
+    background:#9be084;
+	color:#27750b;
+}
+
+.purple{
+    background:#d5a8e0;
+	color:#752983;
+}
+
+/* heading */
+.card h2{
+    margin-bottom:10px;
+}
+
+.blue h2{
+	font-size:36px;
+	color:#2f4c9b;
+}
+
+.blue p{
+	color:#5f6a94;
+}
+
+/* paragraph */
+.card p{
+    line-height:1.6;
+	font-size:16px;
+}
